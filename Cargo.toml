@@ -1,0 +1,18 @@
+[package]
+name = "aathrixdb"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89.0"
+description = "An experimental embedded database for documents, relationships, and AI retrieval"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "aathrixdb"
+path = "src/main.rs"
+
+[features]
+default = ["sqlite", "media"]
+sqlite = []
+media = []
+
+[dependencies]

@@ -1,0 +1,4 @@
+/target/
+*.aathrix
+*.aathrix.lock
+*.aathrix-journal
