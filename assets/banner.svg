@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="0.55" stop-color="#0e1630"/>
+      <stop offset="1" stop-color="#101a3a"/>
+    </linearGradient>
+    <linearGradient id="edgeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.4" fill="#ffffff" opacity="0.05"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#67e8f9"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#dots)"/>
+
+  <!-- ambient glow behind logo -->
+  <circle cx="170" cy="160" r="120" fill="url(#glowCyan)" opacity="0.5"/>
+
+  <!-- decorative background graph (right side) -->
+  <g opacity="0.28" stroke="#3b4a6b" stroke-width="1">
+    <line x1="700" y1="70" x2="830" y2="120"/>
+    <line x1="830" y1="120" x2="980" y2="90"/>
+    <line x1="830" y1="120" x2="900" y2="250"/>
+    <line x1="900" y1="250" x2="1050" y2="270"/>
+    <line x1="980" y1="90" x2="1080" y2="180"/>
+  </g>
+  <g fill="#4a5b85">
+    <circle cx="700" cy="70" r="4"/>
+    <circle cx="830" cy="120" r="5"/>
+    <circle cx="980" cy="90" r="4"/>
+    <circle cx="900" cy="250" r="5"/>
+    <circle cx="1050" cy="270" r="4"/>
+    <circle cx="1080" cy="180" r="4"/>
+  </g>
+
+  <!-- logo: node-graph "A" (documents + directed relationships) -->
+  <g stroke="url(#edgeGrad)" stroke-width="1.6" opacity="0.85" fill="none">
+    <line x1="170" y1="76" x2="132" y2="136" marker-end="url(#arrow)"/>
+    <line x1="170" y1="76" x2="208" y2="136" marker-end="url(#arrow)"/>
+    <line x1="132" y1="136" x2="110" y2="198" marker-end="url(#arrow)"/>
+    <line x1="208" y1="136" x2="230" y2="198" marker-end="url(#arrow)"/>
+    <line x1="110" y1="198" x2="170" y2="198" marker-end="url(#arrow)"/>
+    <line x1="170" y1="198" x2="230" y2="198" marker-end="url(#arrow)"/>
+  </g>
+  <g>
+    <circle cx="170" cy="64" r="26" fill="url(#glowAmber)"/>
+    <circle cx="132" cy="132" r="22" fill="url(#glowCyan)"/>
+    <circle cx="208" cy="132" r="22" fill="url(#glowCyan)"/>
+    <circle cx="110" cy="200" r="22" fill="url(#glowViolet)"/>
+    <circle cx="230" cy="200" r="22" fill="url(#glowViolet)"/>
+    <circle cx="170" cy="200" r="20" fill="url(#glowCyan)"/>
+  </g>
+  <g>
+    <circle cx="170" cy="64" r="11" fill="#fbbf24" stroke="#fde68a" stroke-width="1.5"/>
+    <circle cx="132" cy="132" r="9" fill="#22d3ee" stroke="#a5f3fc" stroke-width="1.5"/>
+    <circle cx="208" cy="132" r="9" fill="#22d3ee" stroke="#a5f3fc" stroke-width="1.5"/>
+    <circle cx="110" cy="200" r="9" fill="#a78bfa" stroke="#ddd6fe" stroke-width="1.5"/>
+    <circle cx="230" cy="200" r="9" fill="#a78bfa" stroke="#ddd6fe" stroke-width="1.5"/>
+    <circle cx="170" cy="200" r="8" fill="#34d399" stroke="#a7f3d0" stroke-width="1.5"/>
+  </g>
+
+  <!-- title -->
+  <text x="330" y="142" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="54" font-weight="700" fill="#e8eefc">Aathrix<tspan fill="#22d3ee">DB</tspan></text>
+  <text x="332" y="176" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="17" fill="#93a4c8">Documents · Relationships · Vectors · Agent Memory</text>
+  <text x="332" y="202" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="13" fill="#5d6f92">Schema-free · Encrypted images · Embedded or HTTP — written in Rust</text>
+
+  <!-- feature pills -->
+  <g font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="12" fill="#9fb0d0">
+    <rect x="330" y="226" width="72" height="26" rx="13" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="366" y="243" text-anchor="middle">Rust</text>
+    <rect x="412" y="226" width="82" height="26" rx="13" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="453" y="243" text-anchor="middle">SQLite</text>
+    <rect x="504" y="226" width="126" height="26" rx="13" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="567" y="243" text-anchor="middle">AES-256-GCM</text>
+    <rect x="640" y="226" width="92" height="26" rx="13" fill="#ffffff" opacity="0.06" stroke="#ffffff" stroke-opacity="0.18"/>
+    <text x="686" y="243" text-anchor="middle">HTTP API</text>
+  </g>
+</svg>

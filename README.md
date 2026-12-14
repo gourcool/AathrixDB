@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="AathrixDB">
+</p>
+
 # AathrixDB
 
 AathrixDB is a experimental database written in Rust. It combines flexible documents, directed relationships, exact vector and keyword retrieval, agent-memory conventions, and encrypted image storage. It an se either its own append-only journal or SQLite for local persistence.
